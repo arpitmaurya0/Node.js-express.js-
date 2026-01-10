@@ -8,6 +8,7 @@ const hostRouter = require('./routes/hostRouter');
 const userRouter = require('./routes/userRouter');
 const rootDir = require('./Utils/pathUtils')
 
+//call express
 const app = express();
 app.use(express.urlencoded());
 

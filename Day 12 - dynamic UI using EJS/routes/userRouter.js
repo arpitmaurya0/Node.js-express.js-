@@ -1,17 +1,16 @@
-//core module
-const path = require('path')
+// Core Modules
+const path = require('path');
 
-//external module
+// External Module
 const express = require('express');
 const userRouter = express.Router();
 
-//local module
-// const rootDir = require('../Utils/pathUtils');
+// Local Module
 const { registeredHomes } = require('./hostRouter');
 
-userRouter.get("/",(req,res,next)=>{
+userRouter.get("/", (req, res, next) => {
   console.log(registeredHomes);
-  res.render('home', {registeredHomes: registeredHomes, pageTitle:'airbnb Home'});
+  res.render('home', {registeredHomes: registeredHomes, pageTitle: 'airbnb Home'});
 });
 
 module.exports = userRouter;
